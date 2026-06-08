@@ -1,0 +1,19 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+.eggs/
+
+# tooling
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# os
+.DS_Store
